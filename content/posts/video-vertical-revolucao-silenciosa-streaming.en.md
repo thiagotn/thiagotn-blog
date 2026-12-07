@@ -1,7 +1,7 @@
 ---
 title: "Vertical Video: The Silent Revolution of Streaming"
 date: 2026-12-06
-description: "How the 9:16 format is rewriting the rules of video consumption — from streaming platforms to microdramas — with data from Omdia, YouTube, and Peacock."
+description: "How the 9:16 format is rewriting the rules of video consumption — from streaming platforms to microdramas — with data from Omdia, YouTube, Peacock, and Reuters."
 tags:
   - streaming
   - vertical-video
@@ -53,6 +53,8 @@ Microdramas — scripted series of 1 to 2 minutes per episode, designed for vert
 
 The core audience is women aged 25–50, though newer titles are increasingly designed to attract male viewers as well. Discovery is driven primarily by YouTube, Instagram, and TikTok.
 
+In the U.S., the microdrama market is expected to generate **$1.5 billion in revenue in 2026**, jumping to nearly **$2 billion in 2027**, according to Omdia. Monthly active users surged from 26 million in 2024 to 66 million in 2025 — more than double. Meanwhile, the traditional U.S. TV sector, valued at about $125 billion, is projected to shrink by up to $15 billion annually over the coming years (PwC).
+
 ### TikTok: The Vertical Laboratory
 
 TikTok, which cemented the 9:16 format as the consumption standard, remains a dominant force. Data from "Year on TikTok 2026" (Dec 2026) reveals:
@@ -82,6 +84,32 @@ Netflix introduced vertical 30-second previews in March 2018, citing mobile devi
 ### YouTube: 70% of Watch Time on Mobile
 
 As far back as 2018, YouTube stated that **more than 70% of watch time occurred on mobile devices**. That figure has likely only grown. In 2026, Shorts is a central part of the platform's strategy, with integration of image posts, AI creation tools, and new monetization formats.
+
+---
+
+## Hollywood Embraces the Vertical Format
+
+A Reuters report (Aug 2026) illustrates how Hollywood is adapting to this reality in practice. Craig Williams, former music producer at Death Row Records, turned a former furniture warehouse in downtown Los Angeles into three studios — renamed Vertical World Studios — dedicated entirely to microdramas, buying fixed sets (hospital room, police station, courtroom, nightclub) at fire-sale prices from studios like Sony Pictures and Paramount.
+
+> *"They started hiring us — and kept hiring us — for microdramas," Williams said. "After a year, I was booked solid all the time. I said: 'I need to build another one.'"*
+
+The context is that Hollywood is shrinking — pending mergers, fear of AI replacing actors, streaming losing ground to YouTube. Microdramas may be the only thing growing in the industry.
+
+### The Economics of Microdramas
+
+The platform CandyJar, which launches a new romance roughly weekly, is on track to generate over **$100 million in annual sales**. Each series runs 50 to 75 episodes, takes about three months to produce, and costs between **$100,000 and $300,000** — versus **$2 million to $4 million** per episode of a traditional half-hour sitcom.
+
+### Audience Diversification
+
+The audience is expanding beyond the core female 25–55 demographic. On the MyDrama platform, men now account for 30% of users, with the fastest growth among 22–27 year-olds — drawn to sci-fi, fantasy, and horror.
+
+### TikTok as a Gateway
+
+TikTok's massive reach has made it a paradise for microdramas, where viewers discover series without hitting a paywall. Actress Issa Rae launched the thriller "Screen Time" on TikTok: **500 million views in one month**.
+
+### Traditional Studios and Executives Getting In
+
+NBCUniversal introduced vertical video on Peacock in early 2025 and launched two unscripted microdramas with Bravo cast members. Fox struck a deal with Holywater — the Ukrainian company behind the MyDrama app — for over 200 titles. Veteran executives are also investing: former Miramax president Bill Block launched the app GammaTime; former ABC Entertainment president Lloyd Braun is backing a studio and platform called aTwist.
 
 ---
 
@@ -124,6 +152,12 @@ Three trends stand out:
 - **SAG-AFTRA creates agreement for vertical microdramas** — Variety, Oct 2025
 - **Vertical video: from 5% (2010) to 29% (2015) of total video viewing** — Mary Meeker / Kleiner Perkins, Internet Trends Report 2015
 - **TikTok: 200M users in Europe, 70% creative discovery, 77% purchase by creator** — Year on TikTok 2026 / Kantar (Dec 2026)
+- **U.S. microdramas: $1.5B (2026) → ~$2B (2027)** — Omdia (via Reuters, Aug 2026)
+- **U.S. microdrama users: 26M (2024) → 66M (2025)** — Omdia (via Reuters, Aug 2026)
+- **U.S. traditional TV: ~$125B, decline of up to $15B/year** — PwC (via Reuters, Aug 2026)
+- **CandyJar: ~$100M/year, cost $100-300K per series vs $2-4M per sitcom** — Reuters, Aug 2026
+- **Issa Rae "Screen Time": 500M views in 1 month on TikTok** — Reuters, Aug 2026
+- **Fox + Holywater: 200+ vertical video titles** — Reuters, Aug 2026
 
 ---
 
