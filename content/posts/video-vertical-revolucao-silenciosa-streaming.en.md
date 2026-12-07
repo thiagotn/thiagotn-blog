@@ -8,7 +8,10 @@ tags:
   - mobile
   - media
   - trends
+images: ["/images/video-vertical-revolucao-streaming.jpeg"]
 ---
+
+![Vertical video: smartphone in 9:16 format contrasting with traditional horizontal screens](/images/video-vertical-revolucao-streaming.jpeg "Vertical video: the silent revolution of streaming")
 
 > *"The fact that microdrama users spend more minutes per day watching short-form dramas on their mobile phones than Amazon, Netflix, or Disney users spend watching content on mobile helps explain why all major platforms are now investing in vertical content."* — Maria Rua Aguete, Omdia, at Content Americas (Jan 2026)
 
