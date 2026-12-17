@@ -1,5 +1,5 @@
 ---
-title: "Resumo: How To Be A Great Engineer In The AI Era (Ryan Peterman, com Mitchell Hashimoto)"
+title: "Resumo: Como ser um bom engenheiro na era da IA (Ryan Peterman, com Mitchell Hashimoto)"
 date: 2026-12-16
 description: "Resumo detalhado da conversa de Mitchell Hashimoto (cofundador da HashiCorp, criador do Ghostty e Rex) com Ryan Peterman sobre escrever software na era da IA — quando ler código, quando delegar, e por que julgamento humano ainda importa."
 tags:
@@ -99,13 +99,15 @@ Ryan pergunta sobre a decisão incomum de Hashimoto de sair de um cargo de lider
 
 Ele observa que hoje, com IA, mais pessoas em cargos executivos conseguem fazer trabalho de produto real — ele mesmo tem agentes trabalhando enquanto passa tempo com a família e revisa o código depois.
 
-## Por que pegou VC pela segunda vez
+## Por que pegou capital de risco (VC) pela segunda vez
+
+**VC** é a sigla em inglês para *Venture Capital* — em português, **capital de risco**. São fundos de investimento que aportam dinheiro em empresas jovens com alto potencial de crescimento em troca de uma fatia (equity). O contrato pressupõe que a empresa vai crescer rápido e gerar um retorno financeiro muito acima do investido — o que significa que o VC não é só dinheiro: vem com a expectativa de construir um negócio escalável e lucrativo, não uma empresa pequena e estável.
 
 Hashimoto poderia se autofinanciar. Pegou VC novamente por três razões:
 
-1. **Sinal de intenção** — comunica que a empresa pretende ter impacto na indústria.
-2. **Um bom VC é valioso** — alguém que desafia suas ideias em vez de só concordar, equilibrando seu hiperfoco técnico com a dimensão de negócio.
-3. **Oportunidade para a equipe** — uma empresa com VC dá a cofundadores e empregados uma chance de sucesso financeiro que um lifestyle business não oferece.
+1. **Sinal de intenção** — o fato de aceitar capital de risco comunica que a empresa pretende ter impacto na indústria, não ser apenas um projeto pequeno.
+2. **Um bom VC é valioso** — alguém que desafia suas ideias em vez de só concordar, equilibrando seu hiperfoco técnico com a dimensão de negócio. Um bom investidor não é só dinheiro, é também um contraponto honesto.
+3. **Oportunidade para a equipe** — uma empresa com capital de risco dá a cofundadores e empregados uma chance de sucesso financeiro que um *lifestyle business* (negócio de estilo de vida, sem ambição de escala) não oferece.
 
 Ele cita o IPO da Anthropic: algo como um em cada três empregados fez 10 milhões de dólares ou mais. Nada mais oferece isso.
 
