@@ -3,9 +3,12 @@ title: "Summary: Why Stripe paid US$7 billion for an AI router (MIT Technology R
 date: 2026-12-30
 description: "Summary of Diego Barreto's article in MIT Technology Review: Stripe's acquisition of OpenRouter shows that choosing which AI model runs each task has shifted from an engineering concern to a CFO strategy."
 tags: ["ai", "business", "infrastructure", "management"]
+images: ["/images/resumo-stripe-openrouter.jpeg"]
 ---
 
 > *Summary of Diego Barreto's article, published in MIT Technology Review Brasil on December 29, 2026. The piece analyzes why Stripe paid over US$7 billion for OpenRouter, a startup that doesn't train models or sell assistants — it routes requests across more than 400 models from 80 providers, choosing the best combination of price, speed, and quality for each request.*
+
+![AI model routing — Stripe's acquisition of OpenRouter](/images/resumo-stripe-openrouter.jpeg "AI router: fiber-optic cables representing different models converging into an optimal route")
 
 ---
 

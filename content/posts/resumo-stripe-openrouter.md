@@ -3,9 +3,12 @@ title: "Resumo: Por que a Stripe pagou US$ 7 bilhões por um roteador de IA (MIT
 date: 2026-12-30
 description: "Resumo do artigo de Diego Barreto no MIT Technology Review: a aquisição da OpenRouter pela Stripe mostra que escolher qual modelo de IA executa cada tarefa deixou de ser assunto de engenharia e virou estratégia de CFO."
 tags: ["ia", "negócios", "infraestrutura", "gestão"]
+images: ["/images/resumo-stripe-openrouter.jpeg"]
 ---
 
 > *Resumo do artigo de Diego Barreto, publicado no MIT Technology Review Brasil em 29 de dezembro de 2026. O texto analisa por que a Stripe pagou mais de US$ 7 bilhões pela OpenRouter, uma startup que não treina modelos nem vende assistentes — apenas roteia pedidos entre mais de 400 modelos de 80 provedores, escolhendo a melhor combinação de preço, velocidade e qualidade para cada requisição.*
+
+![Roteamento de modelos de IA — a aquisição da OpenRouter pela Stripe](/images/resumo-stripe-openrouter.jpeg "Roteador de IA: cabos de fibra óptica representando diferentes modelos convergindo para uma rota ótima")
 
 ---
 
